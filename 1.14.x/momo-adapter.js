@@ -28,7 +28,6 @@ config.inbounds = [
     "tag": "tun-in",
     "type": "tun",
     "interface_name": "momo",
-    "stack": "mixed",
     "mtu": 1500,
     "address": [
       "172.31.0.1/30",
